@@ -1,0 +1,9 @@
+1.what is authorization and authentication and how to implement it?
+2.What is records and after initialize of values can we change the data?
+3.claases in collection?vector is class?
+4.HashMap internally working?contract between hashcode and .equals?
+5.ConcurrentHashMap?
+7.What is difference between spring and springboot?
+8.Minimum cost climbing stairs?
+9.Implement Rate limiter from scratch?
+10.multithreading?
